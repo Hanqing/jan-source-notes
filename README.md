@@ -2,7 +2,7 @@
 
 > 基于 `/Users/hanqing/CliX/jan-main` 本地源码快照（应用版本 0.8.4）的中文架构精读。
 
-在线阅读：<https://hanqing.github.io/jan-source-notes/>
+在线阅读：<https://axecode.github.io/jan-source-notes/>
 
 这不是 Jan 的使用手册，也不是 API 文档，而是一份“跟着一次请求穿过整个系统”的源码阅读笔记。写法参考 `refs/dg-ai-notes`：每章都回答三个问题——**是什么、怎么做、为什么这样做**。
 
